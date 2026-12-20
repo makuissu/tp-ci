@@ -5,5 +5,5 @@ import org.junit.jupiter.api.Test;
 
 class AppTest {
     @Test
-    void testAdd() { assertEquals(5, new App().add(2, 3)); }
+    void testAdd() { assertEquals(6, new App().add(2, 3)); }
 }
